@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Phase de simulation : observation, contrôle et bilan" />
+    <meta name="keywords" content="simulation, observation, contrôle, bilan, inspection" />
+    <meta name="author" content="Thenuxshan Anurajan, Feraoun Amine, Ouardani Nidhal" />
+    <title>Simulation - Projet Simulation Environnementale</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="equipe.html">L'équipe</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Description</a>
+                    <ul class="dropdown-content">
+                        <li><a href="notions.html">Notions de base</a></li>
+                        <li><a href="contraintes.html">Contraintes</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Fonctionnalités</a>
+                    <ul class="dropdown-content">
+                        <li><a href="accueil-prise-en-main.html">Phase d'Accueil</a></li>
+                        <li><a href="configuration.html">Configuration</a></li>
+                        <li><a href="simulation.html">Simulation</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <h1>Contraintes du projet</h1>
+            
+            <section id="types-evenements">
+                <h2>Types d'événements</h2>
+                
+                <article class="type-evenement">
+                    <h3>États et Cycles (Systèmes Passifs)</h3>
+                    <ul>
+                        <li>Génération de Pollution (Ville)</li>
+                        <li>Purification / Réduction de Pollution (Forêt)</li>
+                        <li>Influence Climatique (Chaleur, Froid ou Pluie accrue)</li>
+                    </ul>
+                </article>
+                
+                <article class="type-evenement">
+                    <h3>Mutations et Transformations (Conséquences)</h3>
+                    <ul>
+                        <li>Évolution (Forêt vers Village)</li>
+                        <li>Croissance (Village vers Ville)</li>
+                        <li>Effondrement (Ville vers Ruines)</li>
+                        <li>Asphyxie / Assèchement (Forêt vers Désert)</li>
+                        <li>Gel / Congélation (Forêt vers Toundra ou Océan vers Banquise)</li>
+                        <li>Dégel / Fonte (Banquise ou Toundra)</li>
+                        <li>Évaporation (Océan vers Désert)</li>
+                        <li>Fertilisation (Désert vers Forêt)</li>
+                        <li>Cicatrisation (Cratère vers Terrain normal)</li>
+                        <li>Mise en Danger (Village face aux extrêmes)</li>
+                        <li>Contamination (Océan pollué)</li>
+                    </ul>
+                </article>
+                
+                <article class="type-evenement">
+                    <h3>Aléas et Interactions (Impacts Brusques)</h3>
+                    <ul>
+                        <li>Impact de Météorite</li>
+                        <li>Séisme / Tremblement de terre</li>
+                        <li>Pluie Acide</li>
+                        <li>Déplacement de Pollution (par le Vent)</li>
+                        <li>Blocage / Filtrage (par la Montagne)</li>
+                        <li>Destruction de Biome / Bâtiment</li>
+                    </ul>
+                </article>
+            </section>
+            
+            <section id="statistiques">
+                <h2>Statistiques</h2>
+                
+                <p>Le projet disposera de statistiques qui sont les suivants : <strong>Pollution</strong>, <strong>Pureté</strong>, <strong>Humidité</strong>, <strong>Température</strong>. Chaque biome disposera de ces statistiques, et il y aura une moyenne de statistiques qui évaluera les conditions de la carte entière. La pollution représente l'émission de CO2 dans la zone, la pureté représente la quantité d'oxygène.</p>
+            </section>
+            
+            <section id="cycles-simulation">
+                <h2>Cycles de simulation et unité de temps</h2>
+                
+                <p>Le temps de la simulation est découpé en cycles, chaque cycle correspondant à une unité de temps fixe. À chaque cycle, l'ensemble de la carte est mis à jour simultanément : calcul des nouveaux paramètres, évolution éventuelle des biomes et déclenchement d'événements.</p>
+                
+                <p>Cette élément garantit une évolution cohérente et synchronisée du système. Elle assure également que l'affichage graphique, les statistiques et autres données correspondent toujours au même instant de la simulation.</p>
+                
+                <p>L'utilisation de cycles de simulation permet ainsi de structurer clairement le fonctionnement interne du programme tout en offrant à l'utilisateur une lecture compréhensible et progressive de l'évolution de l'écosystème.</p>
+            </section>
+        </article>
+    </main>
+
+     <footer>
+        <img src="images/logo.png" alt="Logo du projet" />
+        <p>Thenuxshan Anurajan, Feraoun Amine, Ouardani Nidhal L2-MIPI 2025/2026</p>
+        <a href="plan-du-site.html">Plan du site</a>
+    </footer>
+</body>
+</html>

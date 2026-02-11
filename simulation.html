@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Phase de simulation : observation, contrôle et bilan" />
+    <meta name="keywords" content="simulation, observation, contrôle, bilan, inspection" />
+    <meta name="author" content="Thenuxshan Anurajan, Feraoun Amine, Ouardani Nidhal" />
+    <title>Simulation - Projet Simulation Environnementale</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="equipe.html">L'équipe</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Description</a>
+                    <ul class="dropdown-content">
+                        <li><a href="notions.html">Notions de base</a></li>
+                        <li><a href="contraintes.html">Contraintes</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Fonctionnalités</a>
+                    <ul class="dropdown-content">
+                        <li><a href="accueil-prise-en-main.html">Phase d'Accueil</a></li>
+                        <li><a href="configuration.html">Configuration</a></li>
+                        <li><a href="simulation.html">Simulation</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <h1>Phase de Simulation : Observation et Contrôle</h1>
+            
+            
+            <section id="affichage-monde">
+                <h2>Affichage du Monde</h2>
+                
+                <p>Une fois la simulation partie, l'utilisateur devient spectateur. Il ne peut plus toucher au terrain, mais il dirige le temps.
+				L'écran principal montre l'écosystème qui évolue en direct.</p>
+                
+                <ul>
+                    <li><strong>Les Biomes :</strong> On reconnaît chaque case grâce à sa couleur de fond et son image.</li>
+                    <li><strong>Les États :</strong> Un petit filtre visuel s'ajoute sur la case pour montrer son état principal ou un facteur dominant.</li>
+                </ul>
+            </section>
+            
+            <section id="facteurs-monde">
+                <h2>Les 4 Facteurs du Monde</h2>
+                
+                <p>À la place des réglages de probabilités un nouveau panneau affiche 4 cercles colorés. Ils montrent la santé globale du monde.</p>
+                
+                <ul>
+                    <li><strong>Couleurs :</strong> Gris (Pollution), Vert (Pureté), Dégradé Rouge-Bleu (Température) et Bleu Marin (Humidité).</li>
+                    <li><strong>Fonctionnement :</strong> Les cercles se remplissent selon le pourcentage du facteur, avec le nom écrit en dessous pour être clair.</li>
+                </ul>
+            </section>
+            
+            <section id="journal-activite">
+                <h2>Journal d'Activité</h2>
+                
+                <p>À la place des boutons de biomes, une zone de texte liste les derniers événements. En cliquant dessus, une petite fenêtre s'ouvre avec tout l'historique.</p>
+            </section>
+            
+            <section id="controle-temps">
+                <h2>Contrôle du Temps</h2>
+                
+                <p>Ce panneau contient 4 boutons :</p>
+                
+                <ol>
+                    <li><strong>Pause :</strong> Arrête le temps (rend le bouton "Start" gris).</li>
+                    <li><strong>Play :</strong> Relance le temps (rend le bouton "Pause" gris).</li>
+                    <li><strong>Bouton x2 :</strong> Fait passer le temps deux fois plus vite, ce qui est pratique pour passer les moments calmes.</li>
+                    <li><strong>Stop (Arrêt Définitif) :</strong> Finit la simulation et ouvre le bilan</li>
+                </ol>
+            </section>
+            
+            <section id="inspection">
+                <h2>Inspection</h2>
+                
+                <p>Même si on ne peut pas modifier la carte pendant la simulation, on peut regarder les infos précises.</p>
+                
+                <h3>Fenêtre de Détails</h3>
+                
+                <p>En cliquant sur une case, une fenêtre s'ouvre avec les données de cette cellule. On y retrouve les 4 facteurs, mais affichés sous forme de tubes au lieu de cercles, pour voir les niveaux exacts.</p>
+            </section>
+            
+            <section id="phase-bilan">
+                <h2>Phase de Bilan</h2>
+                
+                <p>La partie s'arrête quand l'utilisateur clique sur "Stop". Une fenêtre de résumé s'affiche.</p>
+                
+                <h3>Statistiques</h3>
+                
+                <p>Le système montre un résumé de la partie, avec le pourcentage de chaque biome et un bouton pour voir la liste complète des événements.</p>
+                
+                <h3>Navigation de Sortie</h3>
+                
+                <p>Tout en bas, un bouton rouge "Restart" permet de relancer le logiciel depuis le début (retour à la configuration de base) sans remettre le tuto. Bien sûr, les boutons "Exit" (celui du tuto et celui de la fenêtre principale) sont toujours là pour quitter le programme.</p>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <img src="images/logo.png" alt="Logo du projet" />
+        <p>Thenuxshan Anurajan, Feraoun Amine, Ouardani Nidhal L2-MIPI 2025/2026</p>
+        <a href="plan-du-site.html">Plan du site</a>
+    </footer>
+</body>
+</html>

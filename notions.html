@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Phase de simulation : observation, contrôle et bilan" />
+    <meta name="keywords" content="simulation, observation, contrôle, bilan, inspection" />
+    <meta name="author" content="Thenuxshan Anurajan, Feraoun Amine, Ouardani Nidhal" />
+    <title>Simulation - Projet Simulation Environnementale</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="equipe.html">L'équipe</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Description</a>
+                    <ul class="dropdown-content">
+                        <li><a href="notions.html">Notions de base</a></li>
+                        <li><a href="contraintes.html">Contraintes</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Fonctionnalités</a>
+                    <ul class="dropdown-content">
+                        <li><a href="accueil-prise-en-main.html">Phase d'Accueil</a></li>
+                        <li><a href="configuration.html">Configuration</a></li>
+                        <li><a href="simulation.html">Simulation</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <h1>Notions de base et contraintes du projet</h1>
+            
+            <section id="biomes">
+                <h2>Biomes</h2>
+                
+                <p>De manière générale, un biome désigne un ensemble cohérent de milieux naturels partageant des caractéristiques environnementales similaires, telles que le climat, la végétation, le type de sol ou la présence d'eau. Les biomes permettent de classer les grands types d'environnements présents sur Terre (forêts, déserts, océans, zones polaires, etc.).</p>
+                
+                <p>Dans le cadre de ce projet, un biome correspond à l'état environnemental d'une cellule de la grille représentant la carte. Chaque cellule appartient à un biome précis (mer, forêt, désert, montagne, banquise, village ou ville) et possède des paramètres internes qui décrivent ses conditions locales, et ces paramètres sont qualifiées sous formes de statistique qui sont essentiels au projet. Ces biomes servent de base à la simulation et déterminent la manière dont chaque zone réagit aux conditions climatiques et aux événements.</p>
+            </section>
+            
+            <section id="simulation">
+                <h2>Simulation</h2>
+                
+                <p>Une simulation est un modèle informatique simplifié d'un système réel, permettant d'en observer le comportement et l'évolution dans le temps. Elle repose sur un ensemble de règles et de paramètres qui imitent les mécanismes du système étudié.</p>
+                
+                <p>Dans ce projet, la simulation vise à représenter un écosystème dynamique. Le programme applique à chaque instant des règles de calcul qui modifient l'état des biomes en fonction de la situation, c'est à dire : quel évènements il y a eu ? quels sont les valeurs des statistiques ? quels biomes sont à cotés ? etc. La simulation ne cherche pas à reproduire fidèlement la réalité, mais à proposer un modèle cohérent et compréhensible permettant d'observer des interactions et des phénomènes intéressant pour l'utilisateur.</p>
+            </section>
+            
+            <section id="evolution">
+                <h2>Évolution</h2>
+                
+                <p>L'évolution désigne l'ensemble des transformations progressives subies par un système au cours du temps sous l'effet de différents facteurs. Elle implique une notion de continuité et de dépendance entre les états successifs du système.</p>
+                
+                <p>Dans le simulateur, l'évolution correspond aux changements observés sur la carte au fil des cycles de simulation. Ces changements sont le résultat de l'accumulation des effets climatiques et environnementaux sur chaque cellule qui impacterait trop les statistique de la cellule. Par exemple, une forêt peut progressivement devenir un désert si la température augmente et que l'humidité diminue, ou un village peut évoluer en ville avant de se dégrader en cas de pollution excessive.</p>
+            </section>
+            
+            <section id="evenements">
+                <h2>Événements</h2>
+                
+                <p>De manière générale, un événement correspond à une action ponctuelle qui modifie temporairement ou durablement l'état d'un système. Contrairement à l'évolution continue, un événement se caractérise par son apparition soudaine.</p>
+                
+                <p>Dans le cadre du projet, ils se distinguent par leur nature : des évènement soudains (impacts, séismes), il y aussi les mutation et transformations (changements/évolutions de biomes), jusqu'aux évènements passifs liés à l'existence même des biomes (pollution, régulation thermique). En modifiant directement les statistiques des cellules.</p>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <img src="images/logo.png" alt="Logo du projet" />
+        <p>Thenuxshan Anurajan, Feraoun Amine, Ouardani Nidhal L2-MIPI 2025/2026</p>
+        <a href="plan-du-site.html">Plan du site</a>
+    </footer>
+</body>
+</html>

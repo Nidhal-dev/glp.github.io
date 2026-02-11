@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Phase de simulation : observation, contrôle et bilan" />
+    <meta name="keywords" content="simulation, observation, contrôle, bilan, inspection" />
+    <meta name="author" content="Thenuxshan Anurajan, Feraoun Amine, Ouardani Nidhal" />
+    <title>Simulation - Projet Simulation Environnementale</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="equipe.html">L'équipe</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Description</a>
+                    <ul class="dropdown-content">
+                        <li><a href="notions.html">Notions de base</a></li>
+                        <li><a href="contraintes.html">Contraintes</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Fonctionnalités</a>
+                    <ul class="dropdown-content">
+                        <li><a href="accueil-prise-en-main.html">Phase d'Accueil</a></li>
+                        <li><a href="configuration.html">Configuration</a></li>
+                        <li><a href="simulation.html">Simulation</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <h1>Phase de Configuration et d'Édition</h1>
+            
+            
+            <section id="modification-carte">
+                <h2>Modification de la Carte</h2>
+                
+                <p>Au démarrage, le logiciel est en mode "Édition" (temps arrêté à T=0). C'est le seul moment où l'utilisateur peut tout modifier. Une fois lancé, les réglages seront bloqués.
+				L'utilisateur peut alors modifier la grille pour créer le scénario qu'il veut.</p>
+                
+                <ul>
+                    <li><strong>Action :</strong> Quand il clique sur un biome, celui-ci se met en surbrillance jaune.</li>
+                    <li><strong>Changement :</strong> Un panneau en haut à gauche permet de choisir le nouveau biome. Il contient un bouton pour chaque type de terrain, identifié par son icône.</li>
+                </ul>
+            </section>
+            
+            <section id="reglage-probabilites">
+                <h2>Réglage des Probabilités (Règles du Jeu)</h2>
+                
+                <p>Un panneau sur le côté permet de régler les mathématiques du monde. L'utilisateur peut changer la probabilité (sur 100) de chaque événement en écrivant dans une zone de texte. Chaque réglage est facile à reconnaître grâce à son nom et son icône.</p>
+            </section>
+            
+            <section id="lancement">
+                <h2>Lancement (Transition)</h2>
+                
+                <p>C'est l'étape où l'utilisateur valide ses choix pour démarrer.</p>
+                
+                <h3>Action de Lancement (Bouton Play)</h3>
+                
+                <p>Le bouton rouge "Start", situé seul en haut à droite, sert à valider. Quand on clique dessus la première fois, l'interface change complètement :</p>
+                
+                <ol>
+                    <li>Les panneaux de configuration disparaissent</li>
+                    <li>Deux nouveaux panneaux d'observation apparaissent (qu'on va voir dans la suite).</li>
+                    <li>Le bouton "Start" est remplacé par un panneau de contrôle du temps.</li>
+                </ol>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <img src="images/logo.png" alt="Logo du projet" />
+        <p>Thenuxshan Anurajan, Feraoun Amine, Ouardani Nidhal L2-MIPI 2025/2026</p>
+        <a href="plan-du-site.html">Plan du site</a>
+    </footer>
+</body>
+</html>
